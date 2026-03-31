@@ -1,0 +1,81 @@
+
+body {
+    background-color: whitesmoke; 
+    margin: 0;
+    padding: 40px 0;
+    font-family: "Helvetica", sans-serif;
+}
+
+
+.container {
+    width: 700px;
+    margin: 0 auto;
+}
+
+.card-white {
+    background: seagreen;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+#profile-picture {
+    width: 150px;     
+    height: 150px;   
+    border-radius: 50%; 
+    object-fit: cover; 
+    border: 3px solid white;
+}
+
+
+h1, h2 {
+    color: whitesmoke;
+}
+
+#main-title {
+    color: ghostwhite; 
+    margin-top: 20px;
+}
+
+
+.btn-blue {
+    background-color: whitesmoke;
+    color: seagreen;
+    padding: 12px 24px;
+    border-radius: 5px;
+}
+
+.btn-blue:hover {
+     background-color: springgreen;
+    color: darkgreen;
+}
+fa-brands fa-linkedin {
+    width: 28px;        
+    height: 28px;
+}
+fa-brands fa-linkedin :hover {
+    fill: powderblue;     
+
+@media (max-width: 750px) {
+    .container {
+        width: 90%;
+    }
+}
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
